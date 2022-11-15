@@ -1,4 +1,4 @@
-# Crear un despliegue apache en AWS en modo imperativo (metodo alterntivo al modo declarativo que tuiliza yaml)
+# Crear un despliegue apache en AWS en modo imperativo (metodo alternativo al modo declarativo que utiliza .yaml)
 
 Comando para crear un despliegue basado en la imagen de apache del dockerfile
 ```bash
