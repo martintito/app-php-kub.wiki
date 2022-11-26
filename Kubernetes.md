@@ -17,3 +17,6 @@ Listar los servicios
 
 ![image](https://user-images.githubusercontent.com/11054794/204081580-a8944a02-d5f8-4b55-9236-f01c6b98dcfc.png)
 
+Crear servicio de usuarios
+
+`kubectl create deployment msvc-usuarios --image=aguzf/usuarios:latest --port=8001`
