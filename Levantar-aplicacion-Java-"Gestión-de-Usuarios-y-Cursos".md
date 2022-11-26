@@ -1,3 +1,5 @@
+Una de las características de Spring Boot es que incluye no solo el framework sino tambien autoconfiguracion, dependencias mas facil de administrar y tambien el servidor Tomcat.
+
 **Crear .jar de la aplicación**
 
 `.\mvnw.cmd clean package`
