@@ -2,6 +2,10 @@
 
 `minikube start --no-vtx-check`
 
+Ver el estatus del minikube
+
+`minikube status`
+
 **Crear un deployment para mysql**
 
 ` kubectl create deployment mysql8 --image=mysql:8 --port=3306 --dry-run=client -o yaml > deployment-mysql.yaml`
