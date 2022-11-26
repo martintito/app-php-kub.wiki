@@ -16,4 +16,4 @@ Relacionando los microservicios
 
 
 Obteniendo y creando imagenes
-![image](https://user-images.githubusercontent.com/11054794/204075654-0af8145a-69ef-407e-b692-eca1b61495e0.png)
+![image](https://user-images.githubusercontent.com/11054794/204075707-d5a25e10-ed46-4280-b018-882009d1fcbc.png)
