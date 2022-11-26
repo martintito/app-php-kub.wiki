@@ -42,6 +42,9 @@ Ejecutar el comando para levantar la aplicación
 
 `docker build -t usuarios . `
 
+`docker build -t usuarios . -f .\msvc-usuarios\Dockerfile`
+
+
 ![image](https://user-images.githubusercontent.com/11054794/204073083-2751ba17-c243-43ec-8cc6-6b8b19773dde.png)
 
 **Ver la imagen creada**
