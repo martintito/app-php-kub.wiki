@@ -1,0 +1,19 @@
+**Crear un deployment para mysql**
+
+` kubectl create deployment mysql8 --image=mysql:8 --port=3306 --dry-run=client -o yaml > deployment-mysql.yaml`
+
+
+
+**Aplicar el deployment creado**
+
+`kubectl apply -f .\deployment-mysql.yaml`
+
+
+Exponer el deployment mysql
+
+`kubectl expose deployment mysql8 --port=3306 --type=ClusterIP`
+
+Listar los servicios
+
+![image](https://user-images.githubusercontent.com/11054794/204081580-a8944a02-d5f8-4b55-9236-f01c6b98dcfc.png)
+
