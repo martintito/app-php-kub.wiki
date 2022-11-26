@@ -77,3 +77,7 @@ Levantamos el contenedor en el puerto exterior 8001
 
 ![image](https://user-images.githubusercontent.com/11054794/204092445-1a4405a6-fd38-4547-bd9c-9d410f881a6f.png)
 
+**Creando repositorio y enviando imagenes a Docker Hub **
+![image](https://user-images.githubusercontent.com/11054794/204093380-21fcc18b-00ac-456a-acc2-218e1092667a.png)
+
+
