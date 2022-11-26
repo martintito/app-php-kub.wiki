@@ -22,7 +22,7 @@ Detenemos la aplicación con CRTL + C
 
 ![image](https://user-images.githubusercontent.com/11054794/204072578-e3820a2e-aaad-469e-b922-c68c14850ad1.png)
 
-# **dockerizar la aplicación**
+# **dockerizar la aplicación ' dockerizando Usuarios**
 
 En el IDE se instala un pluggin para docker
 
@@ -69,3 +69,11 @@ Levantamos el contenedor en el puerto exterior 8001
 `docker ps`
 
 ![image](https://user-images.githubusercontent.com/11054794/204074305-b751da4d-7dea-4a89-932f-af7cbf786dd4.png)
+
+
+
+
+### Dockerizacion de Cursos
+
+![image](https://user-images.githubusercontent.com/11054794/204092445-1a4405a6-fd38-4547-bd9c-9d410f881a6f.png)
+
