@@ -40,7 +40,7 @@ Ejecutar el comando para levantar la aplicación
 
 **Creando la imagen**
 
-`docker build .`
+`docker build -t usuarios . `
 
 ![image](https://user-images.githubusercontent.com/11054794/204073083-2751ba17-c243-43ec-8cc6-6b8b19773dde.png)
 
@@ -49,10 +49,11 @@ Ejecutar el comando para levantar la aplicación
 ![image](https://user-images.githubusercontent.com/11054794/204073348-2da53526-0c8f-4121-82db-b755bc25ebeb.png)
 
 **Ejecutar el contenedor**
+Levantamos el contenedor en el puerto exterior 8001
+`docker run -p 8001:8001 08a131481c78`
 
-`docker run 08a131481c78`
+![image](https://user-images.githubusercontent.com/11054794/204074575-2d9c42b5-b2f3-4144-abac-b8fdfa71c056.png)
 
-![image](https://user-images.githubusercontent.com/11054794/204074443-9d55552b-d779-4133-bfb4-57f406ac30ff.png)
 
 
 **Ver el contenedor**
