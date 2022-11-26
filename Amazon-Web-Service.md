@@ -11,6 +11,10 @@
 ![image](https://user-images.githubusercontent.com/11054794/204093833-3f6267e2-7972-458e-a125-47abe869efa7.png)
 
 # Configurar el cliente de aws
+
+![image](https://user-images.githubusercontent.com/11054794/204095749-2d75f946-409c-4fa7-a9e9-1f0f65a10da9.png)
+
+
 ![image](https://user-images.githubusercontent.com/11054794/204094239-94bf990e-5ca5-424d-b2a1-5f80475c5351.png)
 
 # Conexion mediante putty
