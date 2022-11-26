@@ -4,6 +4,10 @@ Una de las características de Spring Boot es que incluye no solo el framework s
 
 `.\mvnw.cmd clean package`
 
+Saltar los tests
+
+`.\mvnw.cmd clean package -DskipTests`
+
 **levantar el servicio en producción**
 
 `java -jar .\target\msvc-usuarios-0.0.1-SNAPSHOT.jar`
@@ -23,13 +27,19 @@ En el IDE se instala un pluggin para docker
 ![image](https://user-images.githubusercontent.com/11054794/204072710-7c28cdd4-b669-44f6-9a15-7725a40d2e14.png)
 
 Dockerfile 
+
 ![image](https://user-images.githubusercontent.com/11054794/204072961-a08ec2c6-5eed-4018-ada1-813ed6f7613e.png)
 
 Carpeta del jar en mi aplicacion
-./target/msvc-usuarios-0.0.1-SNAPSHOT.jar 
+`./target/msvc-usuarios-0.0.1-SNAPSHOT.jar `
 Carpeta en la imagen
-.
+`.`
 
 Ejecutar el comando para levantar la aplicación
-ENTRYPOINT ["java", "-jar", "msvc-usuarios-0.0.1-SNAPSHOT.jar"]
+`ENTRYPOINT ["java", "-jar", "msvc-usuarios-0.0.1-SNAPSHOT.jar"]`
 
+Creando la imagen
+
+![image](https://user-images.githubusercontent.com/11054794/204073083-2751ba17-c243-43ec-8cc6-6b8b19773dde.png)
+
+![image](https://user-images.githubusercontent.com/11054794/204073348-2da53526-0c8f-4121-82db-b755bc25ebeb.png)
