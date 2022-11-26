@@ -1,5 +1,7 @@
 Una de las características de Spring Boot es que incluye no solo el framework sino tambien autoconfiguracion, dependencias mas facil de administrar y tambien el servidor Tomcat.
 
+# Pasos para instanciar la aplicación
+
 **Crear .jar de la aplicación**
 
 `.\mvnw.cmd clean package`
@@ -20,7 +22,7 @@ Detenemos la aplicación con CRTL + C
 
 ![image](https://user-images.githubusercontent.com/11054794/204072578-e3820a2e-aaad-469e-b922-c68c14850ad1.png)
 
-# **DOCKERIZAR LA APLICACIÓN**
+# **dockerizar la aplicación**
 
 En el IDE se instala un pluggin para docker
 
@@ -29,6 +31,9 @@ En el IDE se instala un pluggin para docker
 Dockerfile 
 
 ![image](https://user-images.githubusercontent.com/11054794/204072961-a08ec2c6-5eed-4018-ada1-813ed6f7613e.png)
+
+![image](https://user-images.githubusercontent.com/11054794/204091626-ab42b768-5bc6-4c09-a064-a86674b1a621.png)
+
 
 Carpeta del jar en mi aplicacion
 `./target/msvc-usuarios-0.0.1-SNAPSHOT.jar `
