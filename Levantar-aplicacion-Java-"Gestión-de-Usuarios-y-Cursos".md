@@ -22,3 +22,14 @@ En el IDE se instala un pluggin para docker
 
 ![image](https://user-images.githubusercontent.com/11054794/204072710-7c28cdd4-b669-44f6-9a15-7725a40d2e14.png)
 
+Dockerfile 
+![image](https://user-images.githubusercontent.com/11054794/204072961-a08ec2c6-5eed-4018-ada1-813ed6f7613e.png)
+
+Carpeta del jar en mi aplicacion
+./target/msvc-usuarios-0.0.1-SNAPSHOT.jar 
+Carpeta en la imagen
+.
+
+Ejecutar el comando para levantar la aplicación
+ENTRYPOINT ["java", "-jar", "msvc-usuarios-0.0.1-SNAPSHOT.jar"]
+
