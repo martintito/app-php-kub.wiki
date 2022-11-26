@@ -40,6 +40,20 @@ Ejecutar el comando para levantar la aplicación
 
 Creando la imagen
 
+`docker build .`
+
 ![image](https://user-images.githubusercontent.com/11054794/204073083-2751ba17-c243-43ec-8cc6-6b8b19773dde.png)
 
+Ver la imagen creada
+
 ![image](https://user-images.githubusercontent.com/11054794/204073348-2da53526-0c8f-4121-82db-b755bc25ebeb.png)
+
+Ejecutar el contenedor
+
+`docker run 08a131481c78`
+
+Ver el contenedor
+
+`docker ps`
+
+![image](https://user-images.githubusercontent.com/11054794/204074305-b751da4d-7dea-4a89-932f-af7cbf786dd4.png)
