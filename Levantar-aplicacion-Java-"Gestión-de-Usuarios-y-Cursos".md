@@ -10,4 +10,15 @@ Una de las características de Spring Boot es que incluye no solo el framework s
 
 ![image](https://user-images.githubusercontent.com/11054794/204072186-e3e470f3-90d6-488b-b534-c47f80858de1.png)
 
-la idea es hacer esto utilizando docker dockerizar la aplicacion, configurar un contenedor mediante una imageny que nos permita pubicar una aplicación
+la idea es hacer esto utilizando docker dockerizar la aplicacion, configurar un contenedor mediante una imageny que nos permita pubicar una aplicación.
+
+Detenemos la aplicación con CRTL + C
+
+![image](https://user-images.githubusercontent.com/11054794/204072578-e3820a2e-aaad-469e-b922-c68c14850ad1.png)
+
+DOCKERIZAR LA APLICACIÓN
+
+En el IDE se instala un pluggin para docker
+
+![image](https://user-images.githubusercontent.com/11054794/204072710-7c28cdd4-b669-44f6-9a15-7725a40d2e14.png)
+
