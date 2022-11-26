@@ -34,6 +34,8 @@ Dockerfile
 
 ![image](https://user-images.githubusercontent.com/11054794/204091626-ab42b768-5bc6-4c09-a064-a86674b1a621.png)
 
+![image](https://user-images.githubusercontent.com/11054794/204094656-c677c087-ad0f-46ba-ba94-ce0de60e1fdb.png)
+
 
 Carpeta del jar en mi aplicacion
 `./target/msvc-usuarios-0.0.1-SNAPSHOT.jar `
