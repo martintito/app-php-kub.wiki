@@ -20,7 +20,7 @@ Detenemos la aplicación con CRTL + C
 
 ![image](https://user-images.githubusercontent.com/11054794/204072578-e3820a2e-aaad-469e-b922-c68c14850ad1.png)
 
-DOCKERIZAR LA APLICACIÓN
+# **DOCKERIZAR LA APLICACIÓN**
 
 En el IDE se instala un pluggin para docker
 
@@ -38,21 +38,24 @@ Carpeta en la imagen
 Ejecutar el comando para levantar la aplicación
 `ENTRYPOINT ["java", "-jar", "msvc-usuarios-0.0.1-SNAPSHOT.jar"]`
 
-Creando la imagen
+**Creando la imagen**
 
 `docker build .`
 
 ![image](https://user-images.githubusercontent.com/11054794/204073083-2751ba17-c243-43ec-8cc6-6b8b19773dde.png)
 
-Ver la imagen creada
+**Ver la imagen creada**
 
 ![image](https://user-images.githubusercontent.com/11054794/204073348-2da53526-0c8f-4121-82db-b755bc25ebeb.png)
 
-Ejecutar el contenedor
+**Ejecutar el contenedor**
 
 `docker run 08a131481c78`
 
-Ver el contenedor
+![image](https://user-images.githubusercontent.com/11054794/204074443-9d55552b-d779-4133-bfb4-57f406ac30ff.png)
+
+
+**Ver el contenedor**
 
 `docker ps`
 
