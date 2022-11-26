@@ -50,7 +50,7 @@ Ejecutar el comando para levantar la aplicación
 
 **Ejecutar el contenedor**
 Levantamos el contenedor en el puerto exterior 8001
-`docker run -p 8001:8001 08a131481c78`
+`docker run -p 8001:8001 usuarios`
 
 ![image](https://user-images.githubusercontent.com/11054794/204074575-2d9c42b5-b2f3-4144-abac-b8fdfa71c056.png)
 
