@@ -1,4 +1,4 @@
-# Microservicios:
+# Microservicios
 
 Conjunto de componentes pequeños y autonomos quer colaboran entre si.
 
@@ -11,9 +11,14 @@ El proyecto esta compuesto por dos APIS: Usuarios y Cursos. los cuales interactu
 ![image](https://user-images.githubusercontent.com/11054794/203873610-fdd3ddd5-8351-4188-b870-26646bd024be.png)
 
 **Nueva tecnología y adopción de procesos**
+
 • Reducción de costo
+
 • Ciclos de liberación más rápidos
+
 • Equipos de desarrollo más pequeños
+
+# Spring
 
 ![image](https://user-images.githubusercontent.com/11054794/203875215-1108a99c-a3d5-49f8-9a06-d2c25a9a52d7.png)
 
