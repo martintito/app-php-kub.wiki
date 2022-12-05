@@ -1,28 +1,4 @@
-Una de las características de Spring Boot es que incluye no solo el framework sino tambien autoconfiguracion, dependencias mas facil de administrar y tambien el servidor Tomcat.
-
-# Pasos para instanciar la aplicación
-
-**Crear .jar de la aplicación**
-
-`.\mvnw.cmd clean package`
-
-Saltar los tests
-
-`.\mvnw.cmd clean package -DskipTests`
-
-**levantar el servicio en producción**
-
-`java -jar .\target\msvc-usuarios-0.0.1-SNAPSHOT.jar`
-
-![image](https://user-images.githubusercontent.com/11054794/204072186-e3e470f3-90d6-488b-b534-c47f80858de1.png)
-
-la idea es hacer esto utilizando docker dockerizar la aplicacion, configurar un contenedor mediante una imageny que nos permita pubicar una aplicación.
-
-Detenemos la aplicación con CRTL + C
-
-![image](https://user-images.githubusercontent.com/11054794/204072578-e3820a2e-aaad-469e-b922-c68c14850ad1.png)
-
-# **dockerizar la aplicación ' dockerizando Usuarios**
+# **Dockerizar la aplicación ' dockerizando Usuarios**
 
 En el IDE se instala un pluggin para docker
 
