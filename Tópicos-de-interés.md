@@ -1,8 +1,8 @@
 ### Escalabilidad
 
-![image](https://user-images.githubusercontent.com/11054794/204091258-d435e24d-6dc1-4b51-9dc3-fb6e467df087.png)
-
+Un sistema escalable es aquel que tiene la capacidad de ampliacion de infraestructura para satisfacer un número creciente de clientes o usuarios, sin afectar el rendimiento y calidad nomal del sistema.  Para escalar un sistema, debe agregar hardware adicional o actualizar el hardware existente sin modificar mucho la aplicación.
 
 ### Elasticidad
 
-![image](https://user-images.githubusercontent.com/11054794/204091330-9ead874a-c0df-4980-9d03-97c8950ba63a.png)
+
+Un sistema es elastico cuando tiene la propiedad de la elasticidad dinámica de recursos técnicos como la capacidad del CPU, memoria RAM, almacenamiento y red. Es decir aumentar o reducir costos de infraestructura de forma dinamica de modo que se pueda detectar estas necesidades y adaptarse a ellas automaticamente para reducir el costo
